@@ -25,19 +25,19 @@ public class Main {
             Dance.notCast("Guest Artist Rehearsals",   TimeSlots.WED_330),
 
             // Tue/Thu 3:30
-            new Dance("Little Lion Man",     CONTEMP, 17, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
-            new Dance("Linger",              CONTEMP, 17, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
+            new Dance("Wait For Me",         CONTEMP, 17, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
+            new Dance("Seven Nation Army",      JAZZ, 17, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
 
             // Mon/Wed 4:15
             new Dance("Like A Boy",          HIPHOP,  17, Parity.ODD,  TimeSlots.MON_415, TimeSlots.WED_415),
             new Dance("Love Runs Out",       JAZZ,    22, Parity.EVEN, TimeSlots.MON_415, TimeSlots.WED_415),
 
             // Tue/Thu 4:15
-            new Dance("Wait For It",         HIPHOP,  23, Parity.ODD,  TimeSlots.TUE_415, TimeSlots.THU_415),
-            new Dance("You Stole the Show",  CONTEMP, 20, Parity.EVEN, TimeSlots.TUE_415, TimeSlots.THU_415),
+            new Dance("Wait For Me",        CONTEMP,  23, Parity.ODD,  TimeSlots.TUE_415, TimeSlots.THU_415),
+            new Dance("Seven Nation Army",     JAZZ, 20, Parity.EVEN, TimeSlots.TUE_415, TimeSlots.THU_415),
 
             // Mon/Wed 5:00
-            new Dance("Way Down We Go",      CONTEMP, 21, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
+            new Dance("Otherside",             JAZZ, 21, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
             new Dance("Underdog",            HIPHOP,  19, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
 
             // Mon/Wed 5:45
