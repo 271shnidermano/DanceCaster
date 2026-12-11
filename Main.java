@@ -25,24 +25,24 @@ public class Main {
             Dance.notCast("Guest Artist Rehearsals",   TimeSlots.WED_330),
 
             // Tue/Thu 3:30
-            new Dance("Wait For Me",         CONTEMP, 17, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
-            new Dance("Seven Nation Army",      JAZZ, 17, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
+            new Dance("Wait For Me",         CONTEMP, 19, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
+            new Dance("Seven Nation Army",      JAZZ, 21, Parity.ODD,  TimeSlots.TUE_330, TimeSlots.THU_330),
 
             // Mon/Wed 4:15
-            new Dance("Like A Boy",          HIPHOP,  17, Parity.ODD,  TimeSlots.MON_415, TimeSlots.WED_415),
-            new Dance("Love Runs Out",       JAZZ,    22, Parity.EVEN, TimeSlots.MON_415, TimeSlots.WED_415),
+            new Dance("What About Us",       CONTEMP,  15, Parity.ODD,  TimeSlots.MON_415, TimeSlots.WED_415),
+            new Dance("My Love",              HIPHOP,  19, Parity.ODD, TimeSlots.MON_415, TimeSlots.WED_415),
 
             // Tue/Thu 4:15
-            new Dance("Wait For Me",        CONTEMP,  23, Parity.ODD,  TimeSlots.TUE_415, TimeSlots.THU_415),
-            new Dance("Seven Nation Army",     JAZZ, 20, Parity.EVEN, TimeSlots.TUE_415, TimeSlots.THU_415),
+            new Dance("Open Hearts",          HIPHOP,  13, Parity.ODD,  TimeSlots.TUE_415, TimeSlots.THU_415),
+            new Dance("Hope",                CONTEMP,  23, Parity.ODD, TimeSlots.TUE_415, TimeSlots.THU_415),
 
             // Mon/Wed 5:00
-            new Dance("Otherside",             JAZZ, 21, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
-            new Dance("Underdog",            HIPHOP,  19, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
+            new Dance("Otherside",              JAZZ, 21, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
+            new Dance("Smooth Criminal",      HIPHOP,  17, Parity.ODD,  TimeSlots.MON_500, TimeSlots.WED_500),
 
             // Mon/Wed 5:45
-            new Dance("Breakin' Dishes",     JAZZ,    19, Parity.ODD,  TimeSlots.MON_545, TimeSlots.WED_545),
-            new Dance("Bohemian Rhapsody",   CONTEMP, 19, Parity.ODD,  TimeSlots.MON_545, TimeSlots.WED_545),
+            new Dance("Nate Growing Up",     HIPHOP,   17, Parity.ODD,  TimeSlots.MON_545, TimeSlots.WED_545),
+            new Dance("Home",               CONTEMP, 14, Parity.EVEN,  TimeSlots.MON_545, TimeSlots.WED_545),
 
             // Tue 5:00-6:30 and Thu 5:00-6:30 (different dances, each spans two slots)
             Dance.notCast("Boosh",                     TimeSlots.TUE_500, TimeSlots.TUE_545),
